@@ -1,0 +1,19 @@
+# Chapter 2: Python Projects, Dependencies, and UDFs
+# Section: Lab: package the Meridian scoring code > Step 3: Add pyproject.toml and build
+# Listing 10 of the chapter, as printed.
+
+[project]
+name = "meridian"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+score = "meridian.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

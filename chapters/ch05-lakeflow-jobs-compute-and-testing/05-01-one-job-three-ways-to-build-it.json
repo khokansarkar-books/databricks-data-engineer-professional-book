@@ -1,0 +1,14 @@
+{
+  "name": "meridian_nightly",
+  "tasks": [
+    {
+      "task_key": "load",
+      "notebook_task": {"notebook_path": "/Workspace/Users/you@example.com/meridian/jobs/load"}
+    },
+    {
+      "task_key": "report",
+      "depends_on": [{"task_key": "load"}],
+      "notebook_task": {"notebook_path": "/Workspace/Users/you@example.com/meridian/jobs/report"}
+    }
+  ]
+}

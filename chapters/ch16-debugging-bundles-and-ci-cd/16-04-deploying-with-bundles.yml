@@ -1,0 +1,29 @@
+# Chapter 16: Debugging, Bundles, and CI/CD
+# Section: Deploying with bundles
+# Listing 4 of the chapter, as printed.
+
+bundle:
+  name: meridian
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<workspace>.cloud.databricks.com
+
+  prod:
+    mode: production
+    git:
+      branch: main
+    workspace:
+      host: https://<workspace>.cloud.databricks.com
+      root_path: /Workspace/Shared/.bundle/${bundle.name}/${bundle.target}
+    run_as:
+      service_principal_name: <meridian-deployer-sp-uuid>
+    permissions:
+      - group_name: meridian-engineers
+        level: CAN_VIEW

@@ -1,0 +1,26 @@
+# Appendix C: Syntax Quick Reference
+# Section: Appendix C: Syntax quick reference > Bundle YAML
+# Listing 9 of the chapter, as printed.
+
+bundle:
+  name: meridian
+
+include:
+  - resources/*.yml
+
+variables:
+  schema:
+    default: meridian_dev
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production
+    git:
+      branch: main
+    variables:
+      schema: meridian
+    run_as:
+      service_principal_name: <service-principal-application-id>

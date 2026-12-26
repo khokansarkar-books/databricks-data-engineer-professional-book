@@ -1,0 +1,14 @@
+{
+  "task_key": "quality_ok",
+  "depends_on": [{"task_key": "quality_check"}],
+  "condition_task": {
+    "left": "{{tasks.quality_check.values.null_rate}}",
+    "op": "LESS_THAN",
+    "right": "0.05"
+  }
+},
+{
+  "task_key": "publish",
+  "depends_on": [{"task_key": "quality_ok", "outcome": "true"}],
+  "notebook_task": {"notebook_path": ".../publish"}
+}

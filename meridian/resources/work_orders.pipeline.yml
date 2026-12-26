@@ -1,0 +1,11 @@
+# Chapter 3: the work-order pipeline. The book builds it in the UI; this deploys the same SQL.
+resources:
+  pipelines:
+    work_orders:
+      name: work_orders
+      catalog: workspace
+      schema: meridian
+      serverless: true
+      libraries:
+        - file:
+            path: ../src/pipelines/work_orders.sql

@@ -1,0 +1,22 @@
+# Chapter 2: Python Projects, Dependencies, and UDFs
+# Section: Structure a project for bundles > What the bundle files contain
+# Listing 2 of the chapter, as printed.
+
+bundle:
+  name: meridian
+
+artifacts:
+  default:
+    type: whl
+    build: uv build --wheel
+    path: .
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production

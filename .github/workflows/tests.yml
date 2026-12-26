@@ -1,0 +1,24 @@
+# Runs the Meridian unit tests and data checks on every push and pull request.
+# (The book's production deploy workflow is in meridian/ci/deploy-prod.yml; see the README.)
+name: tests
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: meridian
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install pyspark==4.3.0 pandas pyarrow pytest
+      - run: python -m pytest -q tests

@@ -1,0 +1,14 @@
+# Chapter 16: the smoke test that ci/deploy-prod.yml runs after each production deploy.
+resources:
+  jobs:
+    meridian_smoke_test:
+      name: meridian_smoke_test
+      tasks:
+        - task_key: check_tables
+          spark_python_task:
+            python_file: ../src/smoke_test.py
+          environment_key: default
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "4"

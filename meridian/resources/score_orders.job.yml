@@ -1,0 +1,17 @@
+# Chapter 2: the scoring job, run from the wheel built by the bundle.
+resources:
+  jobs:
+    score_orders:
+      name: score_orders
+      tasks:
+        - task_key: score
+          python_wheel_task:
+            package_name: meridian
+            entry_point: score
+          environment_key: default
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "4"
+            dependencies:
+              - ../dist/*.whl

@@ -1,0 +1,15 @@
+{
+  "task_key": "each_region",
+  "depends_on": [{"task_key": "list_regions"}],
+  "for_each_task": {
+    "inputs": "{{tasks.list_regions.values.regions}}",
+    "concurrency": 2,
+    "task": {
+      "task_key": "region_report",
+      "notebook_task": {
+        "notebook_path": ".../region_report",
+        "base_parameters": {"region": "{{input}}"}
+      }
+    }
+  }
+}

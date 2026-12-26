@@ -1,0 +1,6 @@
+# Chapter 2: Python Projects, Dependencies, and UDFs
+# Section: Structure a project for bundles > What the bundle files contain
+# Listing 4 of the chapter, as printed.
+
+[project.scripts]
+score = "meridian.main:main"
