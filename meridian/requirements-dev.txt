@@ -1,5 +1,4 @@
-# Local testing only (Databricks runtimes already include Spark)
 pyspark==4.3.0
-pandas
-pyarrow
+pandas==3.0.5
+pyarrow==27.0.0
 pytest
