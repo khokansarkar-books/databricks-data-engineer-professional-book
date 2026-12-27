@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/cover.jpg" width="240" alt="Databricks Certified Data Engineer Professional Study Guide cover">
+  <a href="https://www.amazon.com/dp/B0HW61BS88"><img src="docs/images/cover.jpg" width="240" alt="Databricks Certified Data Engineer Professional Study Guide cover"></a>
 </p>
 
 <h1 align="center">Databricks Certified Data Engineer Professional Study Guide</h1>
@@ -7,8 +7,7 @@
 <p align="center">Companion code for the book by <b>Khokan Sarkar</b><br>
 January 2027 Edition · The Databricks Certification Series</p>
 
-<p align="center"><b>Kindle and paperback: coming soon on Amazon.</b>
-<a href="https://www.amazon.com/s?k=Khokan+Sarkar+Databricks">See Khokan Sarkar's Databricks books</a></p>
+<p align="center"><b>Buy the book on Amazon:</b> <a href="https://www.amazon.com/dp/B0HW61BS88">Kindle</a> · <a href="https://www.amazon.com/dp/B0HXZ54TZB">Paperback</a> · <a href="https://www.amazon.com/dp/B0HXZBK617">Hardcover (full colour)</a></p>
 
 ---
 
@@ -41,7 +40,7 @@ The Professional exam describes a production problem and asks which change fixes
   <i>Figure 17.1: The capstone design on one page</i>
 </p>
 
-<p align="center"><b>Kindle and paperback: coming soon on Amazon.</b></p>
+<p align="center"><b>Buy the book on Amazon:</b> <a href="https://www.amazon.com/dp/B0HW61BS88">Kindle</a> · <a href="https://www.amazon.com/dp/B0HXZ54TZB">Paperback</a> · <a href="https://www.amazon.com/dp/B0HXZBK617">Hardcover (full colour)</a></p>
 
 ---
 
