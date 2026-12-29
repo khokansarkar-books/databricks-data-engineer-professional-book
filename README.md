@@ -100,7 +100,7 @@ Then drop the schema when you finish the book: `DROP SCHEMA workspace.meridian C
 
 ## Also in The Databricks Certification Series
 
-- **Databricks Certified Data Engineer Associate Study Guide** (book 1): [companion code](https://github.com/khokansarkar-books/databricks-data-engineer-associate-book)
+- **Databricks Certified Data Engineer Associate Study Guide** (book 1): [Kindle](https://www.amazon.com/dp/B0HXZYB9PG) · [Paperback](https://www.amazon.com/dp/B0HXZSMWW3) · [Hardcover](https://www.amazon.com/dp/B0HXZHKGJ9) · [companion code](https://github.com/khokansarkar-books/databricks-data-engineer-associate-book)
 - **Databricks Certified Data Engineer Professional Study Guide** (book 2, this repo): [Kindle](https://www.amazon.com/dp/B0HW61BS88) · [Paperback](https://www.amazon.com/dp/B0HXZ54TZB) · [Hardcover](https://www.amazon.com/dp/B0HXZBK617)
 - More titles: [Khokan Sarkar's Databricks books on Amazon](https://www.amazon.com/s?k=Khokan+Sarkar+Databricks)
 
