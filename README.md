@@ -98,6 +98,11 @@ databricks bundle destroy -t dev
 
 Then drop the schema when you finish the book: `DROP SCHEMA workspace.meridian CASCADE;`
 
+## On the website
+
+- [Posts from this book](https://khokansarkar-books.github.io/books/databricks-data-engineer-professional/#posts): short, practical fixes for real problems
+- [Free practice exam](https://khokansarkar-books.github.io/practice/databricks-data-engineer-professional/): 150 original questions, timed or by section
+
 ## Also in The Databricks Certification Series
 
 - **Databricks Certified Data Engineer Associate Study Guide** (book 1): [Kindle](https://www.amazon.com/dp/B0HXZYB9PG) · [Paperback](https://www.amazon.com/dp/B0HXZSMWW3) · [Hardcover](https://www.amazon.com/dp/B0HXZHKGJ9) · [companion code](https://github.com/khokansarkar-books/databricks-data-engineer-associate-book)
